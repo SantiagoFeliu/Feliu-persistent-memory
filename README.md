@@ -227,3 +227,7 @@ This repository is a **case study of a local implementation**. Its operational s
 ## Current status versus roadmap
 
 The phases above document historical work. Multi-agent sharing, additional model integrations and stronger provenance controls remain roadmap items until supported by published implementation evidence.
+
+## Community and contributions
+
+Share feedback on the documented retrieval and provenance design, or propose clean-room experiments using synthetic data. Open a GitHub issue with relevant versions, expected behavior and reproducible steps, where applicable. If this repository is useful to your work, consider starring it.
